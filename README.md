@@ -72,6 +72,8 @@ The workbook separates raw ingestion, transformation, assumptions, and presentat
 
 <!-- Add a screenshot of the Executive Dashboard to images/dashboard.png and uncomment the line below -->
 <!-- ![Executive Dashboard](images/dashboard.png) -->
+<img width="1123" height="554" alt="image" src="https://github.com/user-attachments/assets/678408e4-ad1c-4d1c-8df9-9e0f5273ecdc" />
+<img width="848" height="445" alt="image" src="https://github.com/user-attachments/assets/56121466-6985-47ef-947f-0b9ebf23880f" />
 
 *Explore the live model directly in [Google Sheets](https://docs.google.com/spreadsheets/d/1zgcXM6XyMnx2V8l8riQEX_hqoRI-P-dlSK7d3-qYeM8/edit?usp=sharing).*
 
